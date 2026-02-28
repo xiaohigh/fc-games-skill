@@ -1,0 +1,1958 @@
+[
+  {
+    "title": "生化尖兵",
+    "slug": "bio-miracle-commando",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/bio-miracle-commando/play"
+  },
+  {
+    "title": "B-Wings",
+    "slug": "b-wings",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/b-wings/play"
+  },
+  {
+    "title": "快打砖块",
+    "slug": "brick-smash",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/brick-smash/play"
+  },
+  {
+    "title": "刺猬索尼克",
+    "slug": "sonic-the-hedgehog",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/sonic-the-hedgehog/play"
+  },
+  {
+    "title": "红猪",
+    "slug": "red-pig",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/red-pig/play"
+  },
+  {
+    "title": "Tecmo NBA篮球",
+    "slug": "tecmo-nba-basketball",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/tecmo-nba-basketball/play"
+  },
+  {
+    "title": "taito_篮球",
+    "slug": "taito-basketball",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/taito-basketball/play"
+  },
+  {
+    "title": "魂斗罗（30命S弹）",
+    "slug": "contra-30-lives-s-shot",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/contra-30-lives-s-shot/play"
+  },
+  {
+    "title": "烈火92",
+    "slug": "blazing-fire-92",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/blazing-fire-92/play"
+  },
+  {
+    "title": "兵峰3",
+    "slug": "soldier-peak-3",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/soldier-peak-3/play"
+  },
+  {
+    "title": "兵蜂1",
+    "slug": "twinbee-1",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/twinbee-1/play"
+  },
+  {
+    "title": "忍者神龟3(无限生命)",
+    "slug": "tmnt-3-infinite-lives",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/tmnt-3-infinite-lives/play"
+  },
+  {
+    "title": "马里奥16代",
+    "slug": "mario-16",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mario-16/play"
+  },
+  {
+    "title": "空中魂斗罗无敌版",
+    "slug": "air-contra-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/air-contra-invincible-edition/play"
+  },
+  {
+    "title": "柯拉米世界2",
+    "slug": "konami-waiwai-world-2",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/konami-waiwai-world-2/play"
+  },
+  {
+    "title": "街头霸王2",
+    "slug": "street-fighter-2",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/street-fighter-2/play"
+  },
+  {
+    "title": "加纳战机(无限命_无限雷)",
+    "slug": "janus-infinite-lives-bombs",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/janus-infinite-lives-bombs/play"
+  },
+  {
+    "title": "激斗四驱车",
+    "slug": "fierce-combat-four-wheel",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/fierce-combat-four-wheel/play"
+  },
+  {
+    "title": "机械战警2",
+    "slug": "robocop-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/robocop-2/play"
+  },
+  {
+    "title": "火影忍者",
+    "slug": "naruto-fc",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/naruto-fc/play"
+  },
+  {
+    "title": "工人战记2(咚咚2)",
+    "slug": "worker-story-2",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/worker-story-2/play"
+  },
+  {
+    "title": "工人战记(咚咚)",
+    "slug": "worker-chronicles-dong-dong",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/worker-chronicles-dong-dong/play"
+  },
+  {
+    "title": "风月魔传",
+    "slug": "wind-moon-demon-legend",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/wind-moon-demon-legend/play"
+  },
+  {
+    "title": "菲力猫",
+    "slug": "felix-the-cat",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/felix-the-cat/play"
+  },
+  {
+    "title": "飞龙之拳3",
+    "slug": "flying-dragon-fist-3",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/flying-dragon-fist-3/play"
+  },
+  {
+    "title": "飞龙之拳2",
+    "slug": "flying-dragon-fist-2",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/flying-dragon-fist-2/play"
+  },
+  {
+    "title": "飞龙之拳",
+    "slug": "flying-dragon-fist",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/flying-dragon-fist/play"
+  },
+  {
+    "title": "法拉利赛车",
+    "slug": "ferrari-racing",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/ferrari-racing/play"
+  },
+  {
+    "title": "俄罗斯方块",
+    "slug": "tetris-869",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/tetris-869/play"
+  },
+  {
+    "title": "帝国战机",
+    "slug": "imperial-fighter",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/imperial-fighter/play"
+  },
+  {
+    "title": "大空翼",
+    "slug": "captain-tsubasa",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/captain-tsubasa/play"
+  },
+  {
+    "title": "超级间谍赛车",
+    "slug": "super-spy-racer",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/super-spy-racer/play"
+  },
+  {
+    "title": "超级魂2",
+    "slug": "super-soul-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/super-soul-2/play"
+  },
+  {
+    "title": "超级大富豪（百万富翁）",
+    "slug": "super-millionaire-fc",
+    "genre": "策略",
+    "playUrl": "https://www.8090game.com/game/super-millionaire-fc/play"
+  },
+  {
+    "title": "FC原人",
+    "slug": "fc-genjin",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/fc-genjin/play"
+  },
+  {
+    "title": "超惑星战记",
+    "slug": "blaster-master",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/blaster-master/play"
+  },
+  {
+    "title": "蝙蝠侠归来",
+    "slug": "batman-returns",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/batman-returns/play"
+  },
+  {
+    "title": "北斗神拳",
+    "slug": "fist-of-the-north-star",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/fist-of-the-north-star/play"
+  },
+  {
+    "title": "棒球锦标赛",
+    "slug": "baseball-championship",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/baseball-championship/play"
+  },
+  {
+    "title": "巴塞罗纳奥运会",
+    "slug": "barcelona-olympics",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/barcelona-olympics/play"
+  },
+  {
+    "title": "奥运会2",
+    "slug": "olympics-2",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/olympics-2/play"
+  },
+  {
+    "title": "奥运会1",
+    "slug": "olympic-games-1",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/olympic-games-1/play"
+  },
+  {
+    "title": "阿拉丁3",
+    "slug": "aladdin-3",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/aladdin-3/play"
+  },
+  {
+    "title": "阿拉丁2",
+    "slug": "aladdin-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/aladdin-2/play"
+  },
+  {
+    "title": "阿拉丁",
+    "slug": "aladdin",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/aladdin/play"
+  },
+  {
+    "title": "RAD赛车二",
+    "slug": "rad-racer-two",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/rad-racer-two/play"
+  },
+  {
+    "title": "超级足球",
+    "slug": "super-soccer",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/super-soccer/play"
+  },
+  {
+    "title": "F1竞技场",
+    "slug": "f1-arena",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/f1-arena/play"
+  },
+  {
+    "title": "F1赛车",
+    "slug": "f1-racing",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/f1-racing/play"
+  },
+  {
+    "title": "饿狼传说特别版",
+    "slug": "fatal-fury-special-edition",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/fatal-fury-special-edition/play"
+  },
+  {
+    "title": "饿狼传说2",
+    "slug": "fatal-fury-2",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/fatal-fury-2/play"
+  },
+  {
+    "title": "快打传说",
+    "slug": "fast-fight-legend",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/fast-fight-legend/play"
+  },
+  {
+    "title": "银河号",
+    "slug": "galaxy-ship",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/galaxy-ship/play"
+  },
+  {
+    "title": "跑跑卡丁车",
+    "slug": "paopao-kart",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/paopao-kart/play"
+  },
+  {
+    "title": "烈火",
+    "slug": "blazing-fire",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/blazing-fire/play"
+  },
+  {
+    "title": "斧王",
+    "slug": "axelay",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/axelay/play"
+  },
+  {
+    "title": "暗黑破坏神",
+    "slug": "diablo-nes",
+    "genre": "角色扮演",
+    "playUrl": "https://www.8090game.com/game/diablo-nes/play"
+  },
+  {
+    "title": "12人街霸",
+    "slug": "street-fighter-ii-fc-575",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/street-fighter-ii-fc-575/play"
+  },
+  {
+    "title": "街霸二-世界斗士",
+    "slug": "street-fighter-ii-world-warrior",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/street-fighter-ii-world-warrior/play"
+  },
+  {
+    "title": "街头霸王二",
+    "slug": "street-fighter-ii-fc",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/street-fighter-ii-fc/play"
+  },
+  {
+    "title": "18人街霸",
+    "slug": "18-man-street-fighter",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/18-man-street-fighter/play"
+  },
+  {
+    "title": "9人街霸",
+    "slug": "street-fighter-ii-nine-warriors",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/street-fighter-ii-nine-warriors/play"
+  },
+  {
+    "title": "南北战争",
+    "slug": "north-south",
+    "genre": "策略",
+    "playUrl": "https://www.8090game.com/game/north-south/play"
+  },
+  {
+    "title": "四驱车",
+    "slug": "four-wheel-drive",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/four-wheel-drive/play"
+  },
+  {
+    "title": "宇宙巡航机2",
+    "slug": "gradius-ii",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/gradius-ii/play"
+  },
+  {
+    "title": "宇宙巡航机",
+    "slug": "gradius",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/gradius/play"
+  },
+  {
+    "title": "机枪双雄",
+    "slug": "mechanized-attack",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/mechanized-attack/play"
+  },
+  {
+    "title": "马里奥的时间机器",
+    "slug": "marios-time-machine",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/marios-time-machine/play"
+  },
+  {
+    "title": "重装机兵",
+    "slug": "metal-max",
+    "genre": "角色扮演",
+    "playUrl": "https://www.8090game.com/game/metal-max/play"
+  },
+  {
+    "title": "巴特龙战机",
+    "slug": "baltron",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/baltron/play"
+  },
+  {
+    "title": "超音速机车赛",
+    "slug": "mach-rider",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/mach-rider/play"
+  },
+  {
+    "title": "天鲨战机",
+    "slug": "sky-shark",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/sky-shark/play"
+  },
+  {
+    "title": "绿色兵团",
+    "slug": "rush-n-attack",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/rush-n-attack/play"
+  },
+  {
+    "title": "打地鼠（Unl）",
+    "slug": "whack-a-mole-unl",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/whack-a-mole-unl/play"
+  },
+  {
+    "title": "洛克人 2",
+    "slug": "mega-man-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mega-man-2/play"
+  },
+  {
+    "title": "雪人兄弟",
+    "slug": "snow-bros",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/snow-bros/play"
+  },
+  {
+    "title": "双截龙4（目标：叛徒）",
+    "slug": "double-dragon-4-target-traitor",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/double-dragon-4-target-traitor/play"
+  },
+  {
+    "title": "炸弹人2",
+    "slug": "bomberman-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/bomberman-2/play"
+  },
+  {
+    "title": "中国象棋",
+    "slug": "chinese-chess",
+    "genre": "策略",
+    "playUrl": "https://www.8090game.com/game/chinese-chess/play"
+  },
+  {
+    "title": "恐龙战队",
+    "slug": "dino-warriors-fc",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/dino-warriors-fc/play"
+  },
+  {
+    "title": "变月传说",
+    "slug": "double-moon-densetsu",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/double-moon-densetsu/play"
+  },
+  {
+    "title": "火箭车",
+    "slug": "road-fighter",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/road-fighter/play"
+  },
+  {
+    "title": "马戏团 (Circus Charlie)",
+    "slug": "circus-charlie-495",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/circus-charlie-495/play"
+  },
+  {
+    "title": "龙与地下城：烈焰之龙 (ADnD Dragons of Flame)",
+    "slug": "adnd-dragons-of-flame",
+    "genre": "角色扮演",
+    "playUrl": "https://www.8090game.com/game/adnd-dragons-of-flame/play"
+  },
+  {
+    "title": "龙与地下城：长枪英雄",
+    "slug": "adnd-heroes-of-the-lance",
+    "genre": "角色扮演",
+    "playUrl": "https://www.8090game.com/game/adnd-heroes-of-the-lance/play"
+  },
+  {
+    "title": "小鬼当家2 (Home Alone 2 Lost in New York)",
+    "slug": "home-alone-2-lost-in-new-york",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/home-alone-2-lost-in-new-york/play"
+  },
+  {
+    "title": "方程式战斗赛车 (Battle Formula)",
+    "slug": "battle-formula",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/battle-formula/play"
+  },
+  {
+    "title": "迷糊蛋",
+    "slug": "hebereke",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/hebereke/play"
+  },
+  {
+    "title": "忍者猫",
+    "slug": "ninja-cats",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-cats/play"
+  },
+  {
+    "title": "小美人鱼",
+    "slug": "little-mermaid",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/little-mermaid/play"
+  },
+  {
+    "title": "忍者龙牙 (Ninja Crusaders Ryuuga)",
+    "slug": "ninja-crusaders-ryuuga",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-crusaders-ryuuga/play"
+  },
+  {
+    "title": "小红帽",
+    "slug": "magical-doropie",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/magical-doropie/play"
+  },
+  {
+    "title": "金属战士",
+    "slug": "metal-mech",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/metal-mech/play"
+  },
+  {
+    "title": "龙之斗士",
+    "slug": "dragon-fighter",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/dragon-fighter/play"
+  },
+  {
+    "title": "兔宝宝历险记",
+    "slug": "tiny-toon-adventures",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/tiny-toon-adventures/play"
+  },
+  {
+    "title": "合金装备",
+    "slug": "metal-gear",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/metal-gear/play"
+  },
+  {
+    "title": "马力欧医生",
+    "slug": "dr-mario",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/dr-mario/play"
+  },
+  {
+    "title": "怒3",
+    "slug": "ikari-iii",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/ikari-iii/play"
+  },
+  {
+    "title": "怒2",
+    "slug": "ikari-ii",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/ikari-ii/play"
+  },
+  {
+    "title": "怒",
+    "slug": "ikari-warriors",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/ikari-warriors/play"
+  },
+  {
+    "title": "人间兵器(Code Name Viper)",
+    "slug": "code-name-viper",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/code-name-viper/play"
+  },
+  {
+    "title": "蝙蝠侠：小丑归来",
+    "slug": "batman-return-of-the-joker",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/batman-return-of-the-joker/play"
+  },
+  {
+    "title": "蝙蝠侠",
+    "slug": "batman-fc",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/batman-fc/play"
+  },
+  {
+    "title": "机器战警",
+    "slug": "robocop",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/robocop/play"
+  },
+  {
+    "title": "霹雳游侠",
+    "slug": "knight-rider",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/knight-rider/play"
+  },
+  {
+    "title": "七龙珠 大魔王复活",
+    "slug": "dragon-ball-dai-maou-fukkatsu",
+    "genre": "角色扮演",
+    "playUrl": "https://www.8090game.com/game/dragon-ball-dai-maou-fukkatsu/play"
+  },
+  {
+    "title": "七龙珠 神龙之谜",
+    "slug": "dragon-ball-shen-long-no-nazo",
+    "genre": "角色扮演",
+    "playUrl": "https://www.8090game.com/game/dragon-ball-shen-long-no-nazo/play"
+  },
+  {
+    "title": "龙之忍者",
+    "slug": "bad-dudes",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/bad-dudes/play"
+  },
+  {
+    "title": "1943 中途岛之战",
+    "slug": "1943-the-battle-of-midway",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/1943-the-battle-of-midway/play"
+  },
+  {
+    "title": "忍者神龟3",
+    "slug": "teenage-mutant-ninja-turtles-3",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/teenage-mutant-ninja-turtles-3/play"
+  },
+  {
+    "title": "忍者神龟2",
+    "slug": "teenage-mutant-ninja-turtles-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/teenage-mutant-ninja-turtles-2/play"
+  },
+  {
+    "title": "激龟忍者传忍者神龟",
+    "slug": "gekikame-ninja-den",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/gekikame-ninja-den/play"
+  },
+  {
+    "title": "古巴战士革命英雄",
+    "slug": "guerrilla-war",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/guerrilla-war/play"
+  },
+  {
+    "title": "加菲猫",
+    "slug": "garfield-a-week-of-garfield",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/garfield-a-week-of-garfield/play"
+  },
+  {
+    "title": "俄罗斯方块",
+    "slug": "tetris",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/tetris/play"
+  },
+  {
+    "title": "顶级赛车 (Top Rider)",
+    "slug": "top-rider",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/top-rider/play"
+  },
+  {
+    "title": "忍者龙剑传3",
+    "slug": "ninja-ryukenden-3",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-ryukenden-3/play"
+  },
+  {
+    "title": "忍者龙剑传2",
+    "slug": "ninja-gaiden-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-gaiden-2/play"
+  },
+  {
+    "title": "忍者龙剑传",
+    "slug": "ninja-ryukenden",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-ryukenden/play"
+  },
+  {
+    "title": "超人",
+    "slug": "superman",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/superman/play"
+  },
+  {
+    "title": "燃烧篮球",
+    "slug": "moero-junior-basketball-two-on-two",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/moero-junior-basketball-two-on-two/play"
+  },
+  {
+    "title": "三国志 中原之霸者",
+    "slug": "sangokushi-chuugen-no-hasha",
+    "genre": "策略",
+    "playUrl": "https://www.8090game.com/game/sangokushi-chuugen-no-hasha/play"
+  },
+  {
+    "title": "三国志",
+    "slug": "sangokushi-fc",
+    "genre": "策略",
+    "playUrl": "https://www.8090game.com/game/sangokushi-fc/play"
+  },
+  {
+    "title": "彩虹岛",
+    "slug": "rainbow-islands",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/rainbow-islands/play"
+  },
+  {
+    "title": "赤色要塞",
+    "slug": "jackal",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/jackal/play"
+  },
+  {
+    "title": "荒野大镖客",
+    "slug": "gun-smoke",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/gun-smoke/play"
+  },
+  {
+    "title": "最终幻想II",
+    "slug": "final-fantasy-2",
+    "genre": "角色扮演",
+    "playUrl": "https://www.8090game.com/game/final-fantasy-2/play"
+  },
+  {
+    "title": "最终幻想",
+    "slug": "final-fantasy",
+    "genre": "角色扮演",
+    "playUrl": "https://www.8090game.com/game/final-fantasy/play"
+  },
+  {
+    "title": "洛克人6",
+    "slug": "rockman-6",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/rockman-6/play"
+  },
+  {
+    "title": "洛克人5",
+    "slug": "mega-man-v",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mega-man-v/play"
+  },
+  {
+    "title": "洛克人4",
+    "slug": "rockman-4",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/rockman-4/play"
+  },
+  {
+    "title": "洛克人3",
+    "slug": "mega-man-3",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mega-man-3/play"
+  },
+  {
+    "title": "洛克人",
+    "slug": "mega-man",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mega-man/play"
+  },
+  {
+    "title": "泡泡龙",
+    "slug": "bubble-bobble",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/bubble-bobble/play"
+  },
+  {
+    "title": "月宫桌球",
+    "slug": "lunar-ball",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/lunar-ball/play"
+  },
+  {
+    "title": "花式撞球_台球(Side Pocket)",
+    "slug": "side-pocket",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/side-pocket/play"
+  },
+  {
+    "title": "恶魔城外传",
+    "slug": "boku-dracula-kun",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/boku-dracula-kun/play"
+  },
+  {
+    "title": "恶魔城传说",
+    "slug": "castlevania-iii",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/castlevania-iii/play"
+  },
+  {
+    "title": "恶魔城2",
+    "slug": "castlevania-ii-simons-quest",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/castlevania-ii-simons-quest/play"
+  },
+  {
+    "title": "恶魔城",
+    "slug": "castlevania",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/castlevania/play"
+  },
+  {
+    "title": "塞尔达2",
+    "slug": "zelda-ii-the-adventure-of-link",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/zelda-ii-the-adventure-of-link/play"
+  },
+  {
+    "title": "打砖块",
+    "slug": "arkanoid",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/arkanoid/play"
+  },
+  {
+    "title": "变形金刚 (Transformers Convoy no Nazo)",
+    "slug": "transformers-convoy-no-nazo",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/transformers-convoy-no-nazo/play"
+  },
+  {
+    "title": "1942",
+    "slug": "1942",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/1942/play"
+  },
+  {
+    "title": "星空战机",
+    "slug": "star-luster",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/star-luster/play"
+  },
+  {
+    "title": "门门冒险",
+    "slug": "door-door",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/door-door/play"
+  },
+  {
+    "title": "电梯大战",
+    "slug": "elevator-action",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/elevator-action/play"
+  },
+  {
+    "title": "雷鸟号",
+    "slug": "star-force",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/star-force/play"
+  },
+  {
+    "title": "超级星际力量",
+    "slug": "super-star-force",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/super-star-force/play"
+  },
+  {
+    "title": "巴塞罗那奥运会",
+    "slug": "track-and-field-barcelona-olympics",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/track-and-field-barcelona-olympics/play"
+  },
+  {
+    "title": "成龙踢馆",
+    "slug": "spartan-x",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/spartan-x/play"
+  },
+  {
+    "title": "拆屋工 (Wrecking Crew)",
+    "slug": "wrecking-crew",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/wrecking-crew/play"
+  },
+  {
+    "title": "推推乐",
+    "slug": "flappy",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/flappy/play"
+  },
+  {
+    "title": "打空气2",
+    "slug": "dig-dug-ii",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/dig-dug-ii/play"
+  },
+  {
+    "title": "打空气",
+    "slug": "dig-dug",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/dig-dug/play"
+  },
+  {
+    "title": "忍者君 魔城的冒险",
+    "slug": "ninja-kun-majou-no-bouken",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-kun-majou-no-bouken/play"
+  },
+  {
+    "title": "南极大冒险",
+    "slug": "antarctic-adventure",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/antarctic-adventure/play"
+  },
+  {
+    "title": "特库摩超级美式足球",
+    "slug": "tecmo-super-bowl",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/tecmo-super-bowl/play"
+  },
+  {
+    "title": "特库摩美式足球",
+    "slug": "tecmo-bowl",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/tecmo-bowl/play"
+  },
+  {
+    "title": "足球",
+    "slug": "soccer",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/soccer/play"
+  },
+  {
+    "title": "狂热美式足球大赛",
+    "slug": "touchdown-fever",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/touchdown-fever/play"
+  },
+  {
+    "title": "燃烧足球",
+    "slug": "moero-pro-soccer",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/moero-pro-soccer/play"
+  },
+  {
+    "title": "维纳斯足球赛",
+    "slug": "soccer-league-winners-cup",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/soccer-league-winners-cup/play"
+  },
+  {
+    "title": "变形战机",
+    "slug": "thexder",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/thexder/play"
+  },
+  {
+    "title": "救难直升机",
+    "slug": "raid-on-bungeling-bay",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/raid-on-bungeling-bay/play"
+  },
+  {
+    "title": "火凤凰",
+    "slug": "exerion",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/exerion/play"
+  },
+  {
+    "title": "敲冰块 (Ice Climber)",
+    "slug": "ice-climber",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ice-climber/play"
+  },
+  {
+    "title": "气球大战",
+    "slug": "balloon-fight",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/balloon-fight/play"
+  },
+  {
+    "title": "摩托车越野赛",
+    "slug": "motocross-champion",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/motocross-champion/play"
+  },
+  {
+    "title": "越野机车",
+    "slug": "excitebike",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/excitebike/play"
+  },
+  {
+    "title": "转转乐园",
+    "slug": "clu-clu-land",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/clu-clu-land/play"
+  },
+  {
+    "title": "猫捉老鼠2",
+    "slug": "mappy-land",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mappy-land/play"
+  },
+  {
+    "title": "猫捉老鼠 (Mappy)",
+    "slug": "mappy",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mappy/play"
+  },
+  {
+    "title": "街头小子",
+    "slug": "urban-champion",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/urban-champion/play"
+  },
+  {
+    "title": "铁板阵",
+    "slug": "xevious",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/xevious/play"
+  },
+  {
+    "title": "超级铁板阵 加索布之谜",
+    "slug": "super-xevious-gump-no-nazo",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/super-xevious-gump-no-nazo/play"
+  },
+  {
+    "title": "吃豆人",
+    "slug": "pac-man",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/pac-man/play"
+  },
+  {
+    "title": "吃豆人世界",
+    "slug": "pac-land",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/pac-land/play"
+  },
+  {
+    "title": "F1世界冠军杯赛车",
+    "slug": "world-grand-prix-pole-to-finish",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/world-grand-prix-pole-to-finish/play"
+  },
+  {
+    "title": "大蜜蜂",
+    "slug": "galaga",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/galaga/play"
+  },
+  {
+    "title": "小蜜蜂",
+    "slug": "galaxian",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/galaxian/play"
+  },
+  {
+    "title": "冠军淘金者",
+    "slug": "championship-lode-runner",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/championship-lode-runner/play"
+  },
+  {
+    "title": "淘金者",
+    "slug": "lode-runner",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/lode-runner/play"
+  },
+  {
+    "title": "炸弹人",
+    "slug": "bomberman",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/bomberman/play"
+  },
+  {
+    "title": "迷你高尔夫",
+    "slug": "mini-putt",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/mini-putt/play"
+  },
+  {
+    "title": "战斗高尔夫",
+    "slug": "fighting-golf",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/fighting-golf/play"
+  },
+  {
+    "title": "家庭弹珠柜",
+    "slug": "family-pinball",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/family-pinball/play"
+  },
+  {
+    "title": "超级弹珠柜",
+    "slug": "rollerball",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/rollerball/play"
+  },
+  {
+    "title": "超级弹珠柜",
+    "slug": "super-pinball",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/super-pinball/play"
+  },
+  {
+    "title": "弹珠台高手",
+    "slug": "pinball-quest",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/pinball-quest/play"
+  },
+  {
+    "title": "高速弹珠台",
+    "slug": "high-speed",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/high-speed/play"
+  },
+  {
+    "title": "燃烧棒球88决定版",
+    "slug": "burning-baseball-88-decision-edition",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/burning-baseball-88-decision-edition/play"
+  },
+  {
+    "title": "特库摩棒球",
+    "slug": "tecmo-baseball",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/tecmo-baseball/play"
+  },
+  {
+    "title": "棒球 3",
+    "slug": "52-baseball-3",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/52-baseball-3/play"
+  },
+  {
+    "title": "超级实战棒球88版",
+    "slug": "super-real-baseball-88",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/super-real-baseball-88/play"
+  },
+  {
+    "title": "棒球",
+    "slug": "baseball",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/baseball/play"
+  },
+  {
+    "title": "燃烧网球",
+    "slug": "burning-tennis",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/burning-tennis/play"
+  },
+  {
+    "title": "网球",
+    "slug": "fc-tennis",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/fc-tennis/play"
+  },
+  {
+    "title": "马里奥兄弟",
+    "slug": "47-mario-bros",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/47-mario-bros/play"
+  },
+  {
+    "title": "超级马里奥3",
+    "slug": "super-mario-3",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/super-mario-3/play"
+  },
+  {
+    "title": "超级马里奥2",
+    "slug": "super-mario-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/super-mario-2/play"
+  },
+  {
+    "title": "五子棋",
+    "slug": "44-five-in-a-row",
+    "genre": "策略",
+    "playUrl": "https://www.8090game.com/game/44-five-in-a-row/play"
+  },
+  {
+    "title": "大力水手",
+    "slug": "popeye",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/popeye/play"
+  },
+  {
+    "title": "大金刚3",
+    "slug": "donkey-kong-3",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/donkey-kong-3/play"
+  },
+  {
+    "title": "大金刚Jr.",
+    "slug": "donkey-kong-jr",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/donkey-kong-jr/play"
+  },
+  {
+    "title": "大金刚",
+    "slug": "donkey-kong",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/donkey-kong/play"
+  },
+  {
+    "title": "疯狂赛车",
+    "slug": "39-crazy-racing",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/39-crazy-racing/play"
+  },
+  {
+    "title": "功夫小子",
+    "slug": "kung-fu-kid",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/kung-fu-kid/play"
+  },
+  {
+    "title": "加纳战机",
+    "slug": "gana-fighter",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/gana-fighter/play"
+  },
+  {
+    "title": "三目童子",
+    "slug": "three-eyed-adventurer",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/three-eyed-adventurer/play"
+  },
+  {
+    "title": "越野摩托",
+    "slug": "off-road-motorcycle",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/off-road-motorcycle/play"
+  },
+  {
+    "title": "松鼠大作战二代",
+    "slug": "chip-n-dale-rescue-rangers-2",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/chip-n-dale-rescue-rangers-2/play"
+  },
+  {
+    "title": "松鼠大作战一代",
+    "slug": "chip-n-dale-rescue-rangers",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/chip-n-dale-rescue-rangers/play"
+  },
+  {
+    "title": "超时空要塞",
+    "slug": "macross",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/macross/play"
+  },
+  {
+    "title": "影子传说",
+    "slug": "ninja-gaiden",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-gaiden/play"
+  },
+  {
+    "title": "西游记世界",
+    "slug": "journey-to-the-west-world",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/journey-to-the-west-world/play"
+  },
+  {
+    "title": "快打旋风",
+    "slug": "final-fight",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/final-fight/play"
+  },
+  {
+    "title": "沙罗曼蛇",
+    "slug": "salamander",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/salamander/play"
+  },
+  {
+    "title": "坦克大战",
+    "slug": "battle-city",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/battle-city/play"
+  },
+  {
+    "title": "双截龙III",
+    "slug": "double-dragon-iii",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/double-dragon-iii/play"
+  },
+  {
+    "title": "双截龙II",
+    "slug": "double-dragon-ii",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/double-dragon-ii/play"
+  },
+  {
+    "title": "双截龙一代",
+    "slug": "double-dragon-1",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/double-dragon-1/play"
+  },
+  {
+    "title": "魂斗罗二代",
+    "slug": "super-contra-428",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/super-contra-428/play"
+  },
+  {
+    "title": "超级魂斗罗X",
+    "slug": "super-contra-x",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/super-contra-x/play"
+  },
+  {
+    "title": "重级作战(无限命、无限钥匙、无限弹药、死亡后保留武器)",
+    "slug": "heavy-duty-combat",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/heavy-duty-combat/play"
+  },
+  {
+    "title": "中东战争无敌版",
+    "slug": "desert-war-invincible",
+    "genre": "策略",
+    "playUrl": "https://www.8090game.com/game/desert-war-invincible/play"
+  },
+  {
+    "title": "炸弹人无敌版本",
+    "slug": "bomberman-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/bomberman-invincible-edition/play"
+  },
+  {
+    "title": "直升机无敌版",
+    "slug": "helicopter-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/helicopter-invincible-edition/play"
+  },
+  {
+    "title": "宇宙巡航机加强版",
+    "slug": "gradius-enhanced",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/gradius-enhanced/play"
+  },
+  {
+    "title": "翼人无限命",
+    "slug": "winged-warrior-infinite-lives",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/winged-warrior-infinite-lives/play"
+  },
+  {
+    "title": "影子传说无敌版",
+    "slug": "shadow-legend-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/shadow-legend-invincible-edition/play"
+  },
+  {
+    "title": "雪人兄弟 无敌模式",
+    "slug": "snow-bros-invincible-mode",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/snow-bros-invincible-mode/play"
+  },
+  {
+    "title": "星际战士无敌版",
+    "slug": "star-warrior-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/star-warrior-invincible-edition/play"
+  },
+  {
+    "title": "西游记世界一代",
+    "slug": "journey-to-the-west-1",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/journey-to-the-west-1/play"
+  },
+  {
+    "title": "新人类无数命",
+    "slug": "shin-jinrui-infinite-lives",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/shin-jinrui-infinite-lives/play"
+  },
+  {
+    "title": "无赖战士无敌版",
+    "slug": "rogue-warrior-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/rogue-warrior-invincible-edition/play"
+  },
+  {
+    "title": "未来小子",
+    "slug": "little-samson",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/little-samson/play"
+  },
+  {
+    "title": "脱狱2 无敌版",
+    "slug": "prison-break-2-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/prison-break-2-invincible-edition/play"
+  },
+  {
+    "title": "脱狱1 无限血子弹版",
+    "slug": "pow-prisoners-of-war-unlimited-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/pow-prisoners-of-war-unlimited-edition/play"
+  },
+  {
+    "title": "兔宝宝 无敌版",
+    "slug": "tiny-toon-adventures-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/tiny-toon-adventures-invincible-edition/play"
+  },
+  {
+    "title": "特库摩世界杯足球赛",
+    "slug": "tecmo-world-cup-soccer",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/tecmo-world-cup-soccer/play"
+  },
+  {
+    "title": "天才厨师",
+    "slug": "genius-chef",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/genius-chef/play"
+  },
+  {
+    "title": "特救指令（汉化版0.8）",
+    "slug": "rescue-heroes-chinese-version-0-8",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/rescue-heroes-chinese-version-0-8/play"
+  },
+  {
+    "title": "坦克大战 无敌版",
+    "slug": "battle-city-invincible",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/battle-city-invincible/play"
+  },
+  {
+    "title": "台球 无限杆",
+    "slug": "infinite-cue-pool",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/infinite-cue-pool/play"
+  },
+  {
+    "title": "松鼠大作战1 无敌版",
+    "slug": "chip-n-dale-rescue-rangers-1-invincible",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/chip-n-dale-rescue-rangers-1-invincible/play"
+  },
+  {
+    "title": "松鼠大战2无敌版",
+    "slug": "chip-n-dale-rescue-rangers-2-invincible-hack",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/chip-n-dale-rescue-rangers-2-invincible-hack/play"
+  },
+  {
+    "title": "双截龙3 无敌版",
+    "slug": "double-dragon-3-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/double-dragon-3-invincible-edition/play"
+  },
+  {
+    "title": "忍者龙剑传3 无敌版",
+    "slug": "ninja-gaiden-3-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-gaiden-3-invincible-edition/play"
+  },
+  {
+    "title": "双截龙3 超级技能版",
+    "slug": "double-dragon-3-super-skill-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/double-dragon-3-super-skill-edition/play"
+  },
+  {
+    "title": "忍者龙剑传2 无敌版",
+    "slug": "ninja-gaiden-2-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-gaiden-2-invincible-edition/play"
+  },
+  {
+    "title": "双截龙2 无敌版",
+    "slug": "double-dragon-2-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/double-dragon-2-invincible-edition/play"
+  },
+  {
+    "title": "忍者神龟3(无限人)",
+    "slug": "teenage-mutant-ninja-turtles-3-unlimited-lives",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/teenage-mutant-ninja-turtles-3-unlimited-lives/play"
+  },
+  {
+    "title": "热血足球 无限跳跃版",
+    "slug": "hot-blooded-soccer-infinite-jump-edition",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-soccer-infinite-jump-edition/play"
+  },
+  {
+    "title": "热血足球3不完全汉化版",
+    "slug": "hot-blooded-soccer-3-incomplete-translation",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-soccer-3-incomplete-translation/play"
+  },
+  {
+    "title": "忍者龙剑传1 无敌版",
+    "slug": "ninja-gaiden-1-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/ninja-gaiden-1-invincible-edition/play"
+  },
+  {
+    "title": "热血硬派 无敌版",
+    "slug": "hot-blooded-hard-guy-invincible",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-hard-guy-invincible/play"
+  },
+  {
+    "title": "热血新记录完美中文版by空气",
+    "slug": "hot-blooded-new-record-soccer",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-new-record-soccer/play"
+  },
+  {
+    "title": "热血格斗传说汉化版",
+    "slug": "hot-blooded-fighting-legend-chinese",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-fighting-legend-chinese/play"
+  },
+  {
+    "title": "热血篮球 无限跳跃HACK版 V1.1",
+    "slug": "hot-blooded-basketball-infinite-jump-hack-v1-1",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-basketball-infinite-jump-hack-v1-1/play"
+  },
+  {
+    "title": "燃烧战车1加强版",
+    "slug": "burning-tank-1-enhanced",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/burning-tank-1-enhanced/play"
+  },
+  {
+    "title": "潜艇大战 无敌版",
+    "slug": "submarine-warfare-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/submarine-warfare-invincible-edition/play"
+  },
+  {
+    "title": "七宝奇谋无敌版",
+    "slug": "the-goonies-invincible-edition",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/the-goonies-invincible-edition/play"
+  },
+  {
+    "title": "冒险岛4 无敌版",
+    "slug": "adventure-island-4-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/adventure-island-4-invincible-edition/play"
+  },
+  {
+    "title": "怒3 无敌版",
+    "slug": "rage-3-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/rage-3-invincible-edition/play"
+  },
+  {
+    "title": "魔鬼总动员",
+    "slug": "total-recall",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/total-recall/play"
+  },
+  {
+    "title": "摩托 无敌版",
+    "slug": "excitebike-invincible-edition",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/excitebike-invincible-edition/play"
+  },
+  {
+    "title": "迷宫组曲",
+    "slug": "maze-hunter",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/maze-hunter/play"
+  },
+  {
+    "title": "冒险岛3中文版",
+    "slug": "adventure-island-3-chinese-version",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/adventure-island-3-chinese-version/play"
+  },
+  {
+    "title": "冒险岛3完全Hack版",
+    "slug": "adventure-island-3-full-hack",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/adventure-island-3-full-hack/play"
+  },
+  {
+    "title": "冒险岛2无限人",
+    "slug": "adventure-island-2-infinite-lives",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/adventure-island-2-infinite-lives/play"
+  },
+  {
+    "title": "冒险岛1无敌版",
+    "slug": "adventure-island-1-invincible-edition",
+    "genre": "冒险",
+    "playUrl": "https://www.8090game.com/game/adventure-island-1-invincible-edition/play"
+  },
+  {
+    "title": "冒险岛",
+    "slug": "adventure-island",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/adventure-island/play"
+  },
+  {
+    "title": "猫捉老鼠无限命",
+    "slug": "cat-and-mouse-infinite-lives",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/cat-and-mouse-infinite-lives/play"
+  },
+  {
+    "title": "绿色兵团 中文武器加强版",
+    "slug": "green-corps-weapon-enhanced",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/green-corps-weapon-enhanced/play"
+  },
+  {
+    "title": "马戏团 无数人",
+    "slug": "circus-charlie",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/circus-charlie/play"
+  },
+  {
+    "title": "绿色兵团金身无敌版",
+    "slug": "green-beret-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/green-beret-invincible-edition/play"
+  },
+  {
+    "title": "洛克人1无敌版",
+    "slug": "rockman-1-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/rockman-1-invincible-edition/play"
+  },
+  {
+    "title": "龙珠英雄",
+    "slug": "dragon-ball-heroes",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/dragon-ball-heroes/play"
+  },
+  {
+    "title": "罗宾汉 无敌模式",
+    "slug": "robin-hood-invincible-mode",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/robin-hood-invincible-mode/play"
+  },
+  {
+    "title": "龙牙无敌",
+    "slug": "dragon-tooth-invincible",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/dragon-tooth-invincible/play"
+  },
+  {
+    "title": "龙牙无限人",
+    "slug": "dragon-unit-infinite-lives",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/dragon-unit-infinite-lives/play"
+  },
+  {
+    "title": "龙魂无敌版",
+    "slug": "dragon-spirit-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/dragon-spirit-invincible-edition/play"
+  },
+  {
+    "title": "魂斗罗空中 无敌版",
+    "slug": "contra-air-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/contra-air-invincible-edition/play"
+  },
+  {
+    "title": "快打旋风中文版",
+    "slug": "final-fight-chinese-version",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/final-fight-chinese-version/play"
+  },
+  {
+    "title": "嘉蒂外传无敌",
+    "slug": "guardian-legend",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/guardian-legend/play"
+  },
+  {
+    "title": "魂斗罗 2透明无敌版",
+    "slug": "contra-2-transparent-invincible-edition",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/contra-2-transparent-invincible-edition/play"
+  },
+  {
+    "title": "魂斗罗+1无敌版",
+    "slug": "contra-plus-1-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/contra-plus-1-invincible-edition/play"
+  },
+  {
+    "title": "荒野大镖客 子弹无限版+无限人",
+    "slug": "gun-smoke-unlimited-bullets-lives",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/gun-smoke-unlimited-bullets-lives/play"
+  },
+  {
+    "title": "怪鸭历险记无敌版",
+    "slug": "darkwing-duck-invincible",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/darkwing-duck-invincible/play"
+  },
+  {
+    "title": "公路赛车时间无限",
+    "slug": "highway-racer-time-unlimited",
+    "genre": "竞速",
+    "playUrl": "https://www.8090game.com/game/highway-racer-time-unlimited/play"
+  },
+  {
+    "title": "斧王加强版",
+    "slug": "axe-king-enhanced",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/axe-king-enhanced/play"
+  },
+  {
+    "title": "古巴革命人数无限",
+    "slug": "cuban-revolution-unlimited-men",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/cuban-revolution-unlimited-men/play"
+  },
+  {
+    "title": "打砖块240命",
+    "slug": "breakout-240-lives",
+    "genre": "益智",
+    "playUrl": "https://www.8090game.com/game/breakout-240-lives/play"
+  },
+  {
+    "title": "赤影战士(J)透明无敌修正版",
+    "slug": "shatterhand-j-transparent-invincible-fix",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/shatterhand-j-transparent-invincible-fix/play"
+  },
+  {
+    "title": "赤色要塞（不限生命）",
+    "slug": "jackal-unlimited-lives",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/jackal-unlimited-lives/play"
+  },
+  {
+    "title": "成龙之龙加强版",
+    "slug": "jackie-chans-action-kung-fu-enhanced",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/jackie-chans-action-kung-fu-enhanced/play"
+  },
+  {
+    "title": "超时空要塞无敌版",
+    "slug": "macross-invincible",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/macross-invincible/play"
+  },
+  {
+    "title": "超级阿拉伯无敌版",
+    "slug": "super-arabian-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/super-arabian-invincible-edition/play"
+  },
+  {
+    "title": "1944黑客",
+    "slug": "1944-hack",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/1944-hack/play"
+  },
+  {
+    "title": "蝙蝠侠无敌版",
+    "slug": "batman-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/batman-invincible-edition/play"
+  },
+  {
+    "title": "超级马里奥兄弟1 无敌版",
+    "slug": "super-mario-bros-1-invincible",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/super-mario-bros-1-invincible/play"
+  },
+  {
+    "title": "魂斗罗30条命S弹",
+    "slug": "contra-30-lives",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/contra-30-lives/play"
+  },
+  {
+    "title": "马里奥3 无敌熊版",
+    "slug": "mario-3-invincible-bear-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mario-3-invincible-bear-edition/play"
+  },
+  {
+    "title": "马里奥2 无敌版",
+    "slug": "mario-2-invincible-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/mario-2-invincible-edition/play"
+  },
+  {
+    "title": "魂斗罗空中无敌版",
+    "slug": "contra-air-invincible",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/contra-air-invincible/play"
+  },
+  {
+    "title": "超级魂斗罗",
+    "slug": "super-contra",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/super-contra/play"
+  },
+  {
+    "title": "空中魂斗罗",
+    "slug": "super-c",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/super-c/play"
+  },
+  {
+    "title": "赤影战士",
+    "slug": "shadow-of-the-ninja",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/shadow-of-the-ninja/play"
+  },
+  {
+    "title": "魂斗罗 蓝鹰的复仇",
+    "slug": "contra-blue-eagle-revenge",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/contra-blue-eagle-revenge/play"
+  },
+  {
+    "title": "热血时代剧",
+    "slug": "hot-blooded-period-drama",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-period-drama/play"
+  },
+  {
+    "title": "热血行进曲",
+    "slug": "downtown-nekkei-march",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/downtown-nekkei-march/play"
+  },
+  {
+    "title": "热血足球",
+    "slug": "hot-blooded-soccer",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-soccer/play"
+  },
+  {
+    "title": "热血篮球",
+    "slug": "hot-blood-basketball",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/hot-blood-basketball/play"
+  },
+  {
+    "title": "热血曲棍球",
+    "slug": "nekketsu-hockey",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/nekketsu-hockey/play"
+  },
+  {
+    "title": "热血物语",
+    "slug": "river-city-ransom",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/river-city-ransom/play"
+  },
+  {
+    "title": "热血格斗传说",
+    "slug": "hot-blooded-fighting-legend",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/hot-blooded-fighting-legend/play"
+  },
+  {
+    "title": "冒险岛四代 日版",
+    "slug": "adventure-island-iv-japanese",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/adventure-island-iv-japanese/play"
+  },
+  {
+    "title": "冒险岛三代 日版",
+    "slug": "adventure-island-iii-japanese",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/adventure-island-iii-japanese/play"
+  },
+  {
+    "title": "冒险岛二代 日版",
+    "slug": "adventure-island-ii-japanese-version",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/adventure-island-ii-japanese-version/play"
+  },
+  {
+    "title": "冒险岛一代 日版",
+    "slug": "adventure-island-1-japanese",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/adventure-island-1-japanese/play"
+  },
+  {
+    "title": "热血新纪录",
+    "slug": "super-dodge-ball-jp",
+    "genre": "体育",
+    "playUrl": "https://www.8090game.com/game/super-dodge-ball-jp/play"
+  },
+  {
+    "title": "激龟快打 美版",
+    "slug": "teenage-mutant-ninja-turtles-tournament-fighters-us",
+    "genre": "格斗",
+    "playUrl": "https://www.8090game.com/game/teenage-mutant-ninja-turtles-tournament-fighters-us/play"
+  },
+  {
+    "title": "魂斗罗力量",
+    "slug": "contra-force",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/contra-force/play"
+  },
+  {
+    "title": "超级马里奥兄弟 (世界版)",
+    "slug": "super-mario-bros-world-edition",
+    "genre": "动作",
+    "playUrl": "https://www.8090game.com/game/super-mario-bros-world-edition/play"
+  },
+  {
+    "title": "魂斗罗",
+    "slug": "contra",
+    "genre": "射击",
+    "playUrl": "https://www.8090game.com/game/contra/play"
+  }
+]
